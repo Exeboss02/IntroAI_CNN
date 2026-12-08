@@ -1,1 +1,4 @@
 venv
+log
+figures
+.ipynb_checkpoints
